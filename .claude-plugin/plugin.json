@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "launch-maker-outreach",
+  "version": "1.0.0",
+  "description": "Run a team Product Hunt launch outreach campaign with Claude: per-person prompts, a shared Notion log, LinkedIn and X sending rules, live fixes and a launch-day push.",
+  "author": {
+    "name": "Mrudul Gole"
+  },
+  "homepage": "https://github.com/mrudulgole/launch-maker-outreach",
+  "repository": "https://github.com/mrudulgole/launch-maker-outreach",
+  "license": "MIT",
+  "keywords": [
+    "product-hunt",
+    "launch",
+    "outreach",
+    "linkedin",
+    "notion",
+    "skill"
+  ],
+  "icon": "./assets/icon.png"
+}

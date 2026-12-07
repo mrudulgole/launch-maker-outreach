@@ -1,0 +1,15 @@
+{
+  "name": "launch-maker-outreach",
+  "owner": {
+    "name": "Mrudul Gole"
+  },
+  "plugins": [
+    {
+      "name": "launch-maker-outreach",
+      "source": "./",
+      "description": "Run a team Product Hunt launch outreach campaign with Claude: per-person prompts, a shared Notion log, LinkedIn and X sending rules, live fixes and a launch-day push.",
+      "version": "1.0.0"
+    }
+  ],
+  "description": "A Claude skill for running team Product Hunt launch outreach."
+}
