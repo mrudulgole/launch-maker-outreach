@@ -8,7 +8,7 @@ A Claude skill that turns a Product Hunt launch into a team sport. Each teammate
 
 ## Background
 
-We built this while launching CreateOS Sandbox OSS on Product Hunt. Fourteen of us ran it across more than a hundred past leaderboard days, and the launch reached #1 on Product Hunt. We have since used the same structure on multiple product launches. Everything we got wrong along the way is written into the skill as a rule, so you start where we finished.
+This is the structure behind our Product Hunt launches. It took CreateOS to #1 Product of the Day. For CreateOS Sandbox OSS, fourteen of us ran it across more than a hundred past leaderboard days and finished #3 for the day, and our other launches with it have landed at or above #3. Everything we got wrong along the way is written into the skill as a rule, so you start where we finished.
 
 ## What it does
 
