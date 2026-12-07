@@ -55,11 +55,7 @@ cp -r launch-maker-outreach/skills/launch-maker-outreach ~/.claude/skills/
 
 **Claude apps (Cowork, claude.ai)**
 
-Zip the `skills/launch-maker-outreach` folder and upload it in Claude's skills settings.
-
-```
-cd skills && zip -r launch-maker-outreach.zip launch-maker-outreach
-```
+Download `launch-maker-outreach.zip` from the [latest release](https://github.com/mrudulgole/launch-maker-outreach/releases/latest) and upload it in Claude's skills settings.
 
 ## Use it
 
